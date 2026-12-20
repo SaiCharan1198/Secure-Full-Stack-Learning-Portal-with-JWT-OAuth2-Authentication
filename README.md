@@ -67,15 +67,17 @@ flowchart TD
 ## 📂 Repository File Structure
 
 ```text
-├── README.md                                                       # Project documentation & architecture
-├── .gitignore                                                      # Excludes local databases, cache & environments
-├── Pesonalised Learning Path System Report - 20041614.pdf         # Comprehensive 28-page technical specification
-├── Presentation file.pptx                                          # Project architecture & defense slide deck
-├── app.py                                                          # Core Flask routing & controller engine
-├── models.py                                                       # SQLAlchemy database models & schemas
-├── config.py                                                       # Application environment configuration
-├── database_setup.py                                               # Automated table creation script
-├── requirements.txt                                                # Pinned Python package dependencies
+├── README.md                                                       # Master project documentation & architecture
+├── .gitignore                                                      # Git exclusions (db, cache, venv)
+├── docs/                                                           # Technical reports & slide decks
+│   ├── Personalised-Learning-Path-System-Report.pdf                # Comprehensive 28-page technical specification
+│   └── Personalised-Learning-Path-System-Presentation.pptx         # Architecture & defense presentation deck
+├── backend/                                                        # Application controller & data layer
+│   ├── app.py                                                      # Core Flask routing & controller engine
+│   ├── models.py                                                   # SQLAlchemy database models & schemas
+│   ├── config.py                                                   # Application environment configuration
+│   ├── database_setup.py                                           # Automated table creation script
+│   └── requirements.txt                                            # Pinned Python package dependencies
 └── templates/                                                      # Frontend Jinja2 HTML templates
     ├── dashboard.html                                              # Student progress overview
     ├── index.html                                                  # Public portal landing page
@@ -86,7 +88,6 @@ flowchart TD
     ├── forgot_password.html                                        # Password recovery workflow
     └── logout.html                                                 # Session termination page
 ```
-
 ---
 
 ## 🚀 Quickstart & Local Setup
